@@ -1,0 +1,38 @@
+# Large dataset folders
+dataset/
+calibration/
+
+# Data files
+*.bag
+*.db3
+*.mcap
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.csv
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Model/checkpoint/results
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+results/
+outputs/
+logs/
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/system files
+.vscode/
+.idea/
+.DS_Store
